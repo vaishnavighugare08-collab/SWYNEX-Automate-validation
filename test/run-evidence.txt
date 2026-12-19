@@ -1,0 +1,17 @@
+Test 1 - Normal case (practice-data.csv)
+  Expected: status=OK, valid=160, invalid=0
+  Observed: status=OK, valid=160, invalid=0
+  Result: PASS
+
+Test 2 - Empty / missing-input case (empty-sample.csv)
+  Expected: status=EMPTY_FILE, valid=0, invalid=0
+  Observed: status=EMPTY_FILE, valid=0, invalid=0
+  Result: PASS
+
+Test 3 - Constraint violation case (non-positive quantity, synthetic)
+  Expected: status=OK, valid=1 (total=110.00), invalid=2
+  Observed: status=OK, valid=1 (total=110.00), invalid=2
+  Errors captured: ['quantity must be > 0', 'quantity must be > 0']
+  Result: PASS
+
+Summary: 3/3 validation tests passed.

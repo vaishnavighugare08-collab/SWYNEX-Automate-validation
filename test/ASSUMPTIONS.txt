@@ -1,0 +1,18 @@
+Assumptions, Decisions, and Limitations (Task 2 - Automate Validation)
+
+1. Synthetic Data Only:
+   - The supplied input (input/practice-data.csv) and test inputs (test/empty-sample.csv, test/invalid-qty-sample.csv) are fictional/synthetic datasets.
+
+2. Validation Rules:
+   - Required fields: invoice_id, date, customer_code, quantity, unit_price, tax_rate.
+   - Missing or blank numeric values are flagged as invalid rows.
+   - quantity must be strictly positive (> 0).
+   - unit_price and tax_rate must be non-negative (>= 0).
+
+3. Arithmetic & Rounding:
+   - Python's decimal.Decimal is used for exact calculations.
+   - Totals are rounded to 2 decimal places using ROUND_HALF_UP.
+
+4. Limitations:
+   - Date format validity and duplicate invoice_id checks are not enforced.
+   - Currency symbols inside numeric columns are not stripped automatically.
